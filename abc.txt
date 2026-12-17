@@ -1,2 +1,4 @@
+
 just created merge branches
-wan to create merge confilic a*b=ab 
+wan to create merge confilic a*b=ab =
+
