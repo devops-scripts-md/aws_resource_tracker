@@ -1,1 +1,2 @@
-just created merge branches 
+just created merge branches
+wan to create merge confilic a*b=ab 
